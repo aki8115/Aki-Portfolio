@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>work10</title>
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&family=Italiana&family=Noto+Serif+JP:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header_wrap">
+            <a href="index.html#top">
+                <div class="site-title">Aki Portfolio</div>
+            </a>
+            <nav>
+                <ul>
+                    <!-- <div class="site-title-sp">Aki Portfolio</div> -->
+                    <li><a href="index.html#top">Top</a></li>
+                    <li><a href="index.html#works">Works</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </header>
+
+    <main class="Work">
+
+        <div class="cotainer">
+
+            <div class="hero-section left">
+                <div class="hero-info">
+                    <h2>WINTRR BIG BARGAIN</h2>
+                    <div class="work-body2">
+                        <div class="tag">デザイン</div>
+                        <!-- <div class="tag2">コーディング</div> -->
+                    </div>
+                    <!-- <a href="https://aki8115.github.io/MinnanoCL/" -->
+                    <!-- class="site-link">https://aki8115.github.io/MinnanoCL/</a> -->
+                </div>
+
+                <div class="hero-image img2">
+                    <img src="img/大人カジュアル.png" alt="WINTRR BIG BARGAINのバナー">
+                </div>
+            </div>
+
+            <div class="overview-section balloon">
+                <div class="overview-box">
+
+                    <div class="row">
+                        <h3>概要</h3>
+                        <p>バナー</p>
+                    </div>
+
+                    <div class="row">
+                        <h3>制作目的</h3>
+                        <p>
+                            アパレルサイトの年末バーゲンを告知し、キャンペーンへの興味・関心を高め、商品購入につなげることを目的としたバナーを制作しました。
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <h3>ターゲット</h3>
+                        <p>20代後半〜40代前半の女性。仕事・家事・育児に励みながら、ファッションを楽しみたい方や、日頃頑張っている自分へのご褒美を購入したい方をターゲットとしています。</p>
+                    </div>
+
+                    <div class="row">
+                        <h3>こだわり</h3>
+                        <p>
+                            ブランドイメージである「抜け感のある大人カジュアルな雰囲気」を表現するため、ボルドーとローズベージュを基調とした、落ち着きのある上品な配色に仕上げました。
+                            写真を使用せず、文字の大きさや太さ、余白にメリハリをつけることで、インパクトのある文字組を意識しています。
+                            最大70％OFFを大きく配置し、カルーセル内でもキャンペーンのお得感が瞬時に伝わるよう工夫しました。
+                            また、斜めのラインや星のあしらいで年末バーゲンならではの特別感を演出し、日頃仕事・家事・育児を頑張る女性が、自分へのご褒美を購入したくなるようなワクワク感と、
+                            大人の女性にふさわしい洗練された雰囲気の両立を目指しました。
+                        </p>
+                    </div>
+
+                    <div class="row">
+                        <h3>担当範囲</h3>
+                        <p>デザイン</p>
+                    </div>
+
+                    <div class="row">
+                        <h3>制作期間</h3>
+                        <p>1週間</p>
+                    </div>
+
+                    <div class="row">
+                        <h3>使用ツール</h3>
+                        <p>Photoshop</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- <div class="scroll-sign">▼スクロールしてご覧ください。</div>
+            <div class="screenshots-section balloon">
+
+                <div class="screenshot_pc pc_only">
+                    <img src="" alt="">
+                </div>
+
+                <div class="screenshot_sp">
+                    <img src="" alt="">
+                </div>
+            </div> -->
+
+            <div class="btn bn-top">
+                <a class="view-more" href="works.html">一覧へ戻る →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a class="to-top" href="#"></a>
+        <p>© Aki Portfolio</p>
+    </footer>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="main.js"></script>
+    <script>
+        function showConfirmation() {
+            document.getElementById('confirmation').style.display = 'block';
+            return false; // デモ用に送信をブロック -->
+        }
+    </script>
+    <script>
+        const today = new Date().toISOString().split('T')[0];
+        document.querySelector('input[type="date"]').setAttribute('min', today);
+    </script>
+
+
+</body>
+
+</html>

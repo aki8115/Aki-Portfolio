@@ -315,6 +315,10 @@ section {
     color: #000;
 }
 
+.bn-top {
+    padding-top: 80px;
+}
+
 .view-more {
     display: inline-block;
     margin: 0 auto;
